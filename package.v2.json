@@ -1,0 +1,14 @@
+{
+  "MadreelAssistant": {
+    "name": "MADREEL 115 助手",
+    "description": "基于 MADREEL OpenAPI v2 的 MoviePilot 原生资源搜索、每日签到与 115 分享解锁助手。",
+    "labels": "115网盘,搜索,签到",
+    "version": "1.0.0",
+    "icon": "https://raw.githubusercontent.com/jxxghp/MoviePilot-Plugins/main/icons/cloud.png",
+    "author": "lvlvcmcm1314",
+    "level": 1,
+    "history": {
+      "v1.0.0": "初始版本：支持 MADREEL OpenAPI v2 SDK 适配层、每日定时签到、按 TMDB ID 接入 MP 原生搜索框与解锁转存联动。"
+    }
+  }
+}
